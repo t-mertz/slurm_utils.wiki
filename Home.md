@@ -1,3 +1,4 @@
 Welcome to the SLURM Utilities wiki!
 
 * [Installation](https://github.com/t-mertz/slurm_utils/wiki/Installation)
+* [Submit](https://github.com/t-mertz/slurm_utils/wiki/Submit)
