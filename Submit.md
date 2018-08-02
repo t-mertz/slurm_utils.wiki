@@ -5,27 +5,28 @@ The terminal command `ssubmit` executes the submission program, which allows you
 
 ### Example:
 Assuming a calculation is defined by two (varying) parameters A (10 values) and B (4 values), the directory structure would look like this:
-> calculation/
->   |
->   +-- A0_B0/
->   |     |
->   |     +-- output files
->   |
->   +-- A0_B1/
->   |     |
->   |     +-- output files
->   |
->   +-- A0_B2/
->   |     |
->   |     +-- output files
->   |
->   .
->   .
->   .
->   +-- A10_B4/
->   |     |
->   |     +-- output files
->   |
->   +-- config.ini
->   |
->   +-- slurm.log
+
+    calculation/
+     |
+     +-- A0_B0/
+     |    |
+     |    +-- output files
+     |
+     +-- A0_B1/
+     |    |
+     |    +-- output files
+     |
+     +-- A0_B2/
+     |    |
+     |    +-- output files
+     |
+     .
+     .
+     .
+     +-- A10_B4/
+     |    |
+     |    +-- output files
+     |
+     +-- config.ini
+     |
+     +-- slurm.log
