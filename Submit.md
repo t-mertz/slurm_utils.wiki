@@ -32,7 +32,7 @@ Assuming a calculation is defined by two (varying) parameters A (10 values) and 
      +-- slurm.log
 
 
-# Command line options
+# Command line Arguments
 
 Usage: `ssubmit [START] N [-f FILENAME] [-F FILENAME] [-h]`
 
