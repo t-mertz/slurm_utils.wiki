@@ -30,3 +30,32 @@ Assuming a calculation is defined by two (varying) parameters A (10 values) and 
      +-- config.ini
      |
      +-- slurm.log
+
+
+# Command line options
+
+Usage: `ssubmit [START] N [-f FILENAME] [-F FILENAME] [-h]`
+
+### N
+Number of jobs to submit.
+
+### START (optional)
+Specifies the index of the first job to submit.
+Jobs from `START` to `START+N-1` are submitted.
+
+### -f (optional)
+Usage: [-f FILENAME]
+
+Default: FILENAME=config.ini
+
+Specifies the file containing the configuration options.
+
+### -F (optional)
+Usage: [-F FILENAME]
+
+Create a default configuration file at `./FILENAME`.
+
+### -h (optional)
+Usage: [-h]
+
+Print help to screen.
