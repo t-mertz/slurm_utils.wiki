@@ -63,4 +63,4 @@ Print help to screen.
 # Logfile
 A logfile containing all job submission information and error data is stored in `./slurm.log`. This is the same output that is also printed to the screen.
 
-After submitting all jobs _ssubmit_ summarizes a summary and displays the next job in line to be submitted.
+After submitting all jobs _ssubmit_ prints a summary and displays the next job in line to be submitted.
