@@ -10,6 +10,6 @@ Download the wheel and install via
 Clone the most recent release and install via
 `pip install --user <path_to_slurm_utils>`
 
-The `--user` option is important, since in most cases you won't have write access for `/usr/local/lib/`.
+The `--user` option is important, since in most cases you won't have write access to `/usr/local/lib/`.
 
 Make sure that you add `~/.local/bin` to your `PATH` environment variable if not already present, so that your terminal can find the executables.
