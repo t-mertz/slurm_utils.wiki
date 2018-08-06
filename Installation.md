@@ -1,12 +1,14 @@
 # Installation
 
-There are two ways to install sutils.
+There are two ways to install SUTILS, either from source or from wheel. You can download both [here](https://github.com/t-mertz/slurm_utils/releases).
 
-## From Wheel
+Since this package does not contain any compiled C extensions, the only difference is that with wheel you don't need to extract an archive.
+
+## Installation from Wheel
 Download the wheel and install via
 `pip install --user sutils*.whl`
 
-## From Source
+## Installation from Source
 Clone the most recent release and install via
 `pip install --user <path_to_slurm_utils>`
 
