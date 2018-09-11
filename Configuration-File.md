@@ -33,25 +33,25 @@ Users can create new sections to define parameters following the guide below.
 ### Scalar parameters
 A scalar parameter takes scalar values. The corresponding section looks like:
 
-    [parameter-scalar]
+    [par-<name>]
     value=<value>
 
 It is possible to specify several values for which one would like to do a calculation via:
 
-    [parameter-scalar]
+    [par-<name>]
     values=<value>,<value>,<value>
 
 For convenience there are also shortcuts for creating parameter ranges:
 
-    [parameter-range]
+    [par-<name>]
     lo=<smallest value>
     hi=<largest value>
     step=<step size>
 
-This considers values lo+x*step<=hi.
+This considers values `lo+x*step<=hi`.
 It is also possible to specify the number of points (including endpoints) instead, which selects the appropriate step size automatically.
 
-    [parameter-range]
+    [par-<name>]
     lo=<smallest value>
     hi=<largest value>
     points=<number of points>
