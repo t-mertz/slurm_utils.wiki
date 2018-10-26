@@ -16,7 +16,8 @@ In general this is just a grouped value assignment, however, there are some impo
 * Options can only appear in sections
 * Only one section name or value assignment is allowed per line
 * Assignments may not be spread over multiple lines
-* Finally, empty lines and whitespaces are ignored.
+* Empty lines and whitespaces are ignored
+* Line comments start with `;`
 
 # SUTILS Configuration File
 In SUTILS the configuration file has several predefined (general, slurm) and user-defined (parameters) sections.
