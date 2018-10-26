@@ -2,4 +2,4 @@ For better cluster usage and performance it is convenient to allocate whole node
 
 ## Command Line Options
 
-`asbatch [FILENAME]`
+Usage: `asbatch [FILENAME]`
