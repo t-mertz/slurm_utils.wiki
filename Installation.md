@@ -8,6 +8,10 @@ Since this package does not contain any compiled C extensions, the only differen
 Download the wheel and install via
 `pip install --user <wheel name>`.
 
+The `--user` option is important, since in most cases you won't have write access to `/usr/local/lib/`.
+
+Make sure that you add `~/.local/bin` to your `PATH` environment variable if not already present, so that your terminal can find the executables.
+
 ## Installation from Source
 Clone the most recent release or download the source and extract via `tar -xf <archive_name>`.
 
